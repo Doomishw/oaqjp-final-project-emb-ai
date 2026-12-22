@@ -16,6 +16,9 @@ def sent_detector():
     sadness = response['sadness']
     dominant_emotion = response['dominant_emotion']
 
+    if dominant_emotion is None:
+        return "¡Texto inválido! ¡Por favor, intenta de nuevo!"
+
     return (
         f"Para la declaración dada, la respuesta del sistema es "
         f"'anger': {anger}, 'disgust': {disgust}, 'fear': {fear}, "
